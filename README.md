@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Currently working on a web scraper to gather flavour profiles for wine, colate it and add it to a database to try my had a building a recomendation engine<br>🤝 Building a recommendation engine<br>🌱 Data Engineering | Microsoft Fabric<br>💬 Ask about my D&D Combat tracker<br>⚡ Fun Fact: 5 Kids is too many
+🔭 Currently working on a motorcycle emergency Identification system to provide all essential information in the event of an emergency<br>🤝 Building AI applications<br>🌱 Data Engineering | Microsoft Fabric<br>💬 Ask about Minute Zero<br>⚡ Fun Fact: 5 Kids is too many
 
 
 ## 🌐 Socials:
